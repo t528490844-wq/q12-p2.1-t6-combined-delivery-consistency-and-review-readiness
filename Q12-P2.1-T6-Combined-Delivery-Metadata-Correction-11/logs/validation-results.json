@@ -1,0 +1,167 @@
+{
+  "schema": "q12-t6-metadata-correction-11-full-validation/v1",
+  "task": "Q12-P2.1-T6-COMBINED-DELIVERY-METADATA-CORRECTION-11",
+  "check_count": 12,
+  "passed": 12,
+  "failed": [],
+  "all_ok": true,
+  "checks": [
+    {
+      "id": "V01_manifest_body_count",
+      "ok": true,
+      "detail": "file_count/body_file_count/manifest_file_count/sha_list_file_count/total_file_count all recomputed from actual files; see 08-MANIFEST.json"
+    },
+    {
+      "id": "V02_sha_list_entry_count",
+      "ok": true,
+      "detail": "sha_list_entry_count == actual entries in 09-SHA256SUMS.txt (body + manifest, excluding SHA list itself)"
+    },
+    {
+      "id": "V03_all_sha256_recomputed",
+      "ok": true,
+      "detail": {
+        "mismatches": [],
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "V04_all_byte_counts_recomputed",
+      "ok": true,
+      "detail": "body_bytes/manifest_bytes/sha_list_bytes/total_bytes all recomputed from actual files; see 08-MANIFEST.json"
+    },
+    {
+      "id": "V05_directory_manifest_bidirectional",
+      "ok": true,
+      "detail": {
+        "missing": [],
+        "extra": [],
+        "duplicates": []
+      }
+    },
+    {
+      "id": "V06_path_case_and_normalization",
+      "ok": true,
+      "detail": {
+        "case_duplicates": [],
+        "non_normalized": []
+      }
+    },
+    {
+      "id": "V07_readme_manifest_consistency",
+      "ok": true,
+      "detail": {
+        "tokens": [
+          "18",
+          "19",
+          "20",
+          "328,222",
+          "3,861",
+          "1,793",
+          "333,876",
+          "LOCAL_ONLY_AWAITING_TRAE_PUBLISH",
+          "PUBLISHED_GITHUB_PAGES_VERIFIED"
+        ],
+        "task10_original": {
+          "body_file_count": 18,
+          "manifest_file_count": 1,
+          "sha_list_file_count": 1,
+          "total_file_count": 20,
+          "sha_list_entry_count_original": 18,
+          "sha_list_entry_count_corrected": 19,
+          "body_bytes": 328222,
+          "manifest_bytes": 3861,
+          "sha_list_bytes": 1793,
+          "total_bytes": 333876,
+          "manifest_sha256": "650a5dd1da76f8add354ff53f46be297a6bcad18501b466ab8ed2cb26612416c",
+          "sha_list_sha256": "ed9a819315faad8fd01617c30ed1c65df856ceb0a0b25e0a1122840df07211aa"
+        }
+      }
+    },
+    {
+      "id": "V08_issue_status_consistency",
+      "ok": true,
+      "detail": {
+        "issue_count": 11,
+        "changed": [
+          "ISS-10"
+        ]
+      }
+    },
+    {
+      "id": "V09_original_packages_immutable",
+      "ok": true,
+      "detail": {
+        "08": {
+          "entries": 691,
+          "mismatches": [],
+          "manifest_sha256": "bfdfca62a9ff4ab2eb204106e13cf7b17dcc5bc4a6da106eaac5c49e8ee98ae7",
+          "sha_list_sha256": "5f1dab7e9ae3b16ce0156ae31009de685951874df94bf693b0767cda06a3e74d"
+        },
+        "09": {
+          "entries": 169,
+          "mismatches": [],
+          "manifest_sha256": "1f642af9bb6c696394bc89dfcf41fcb1cf5fdeae55c0539dbb4925f4320e474d",
+          "sha_list_sha256": "086ec7ae44f722cefe5266ff2f484781d2043db5965375e29e85f5b470d307cc"
+        },
+        "10": {
+          "entries": 19,
+          "mismatches": [],
+          "manifest_sha256": "650a5dd1da76f8add354ff53f46be297a6bcad18501b466ab8ed2cb26612416c",
+          "sha_list_sha256": "ed9a819315faad8fd01617c30ed1c65df856ceb0a0b25e0a1122840df07211aa"
+        },
+        "10_matches_task10_original": true
+      }
+    },
+    {
+      "id": "V10_reconciliation_csv_consistency",
+      "ok": true,
+      "detail": {
+        "02_rows": 4,
+        "03_task10_files": 20,
+        "04_rows": 20,
+        "05_rows": 11
+      }
+    },
+    {
+      "id": "V11_public_task10_verification_log",
+      "ok": true,
+      "detail": {
+        "entry": "https://t528490844-wq.github.io/q12-p2.1-t6-combined-delivery-consistency-and-review-readiness/",
+        "rows": 9
+      }
+    },
+    {
+      "id": "V12_negative_mutation_tests",
+      "ok": true,
+      "detail": [
+        {
+          "id": "M01_sha_list_entry_count_minus_1",
+          "caught": true
+        },
+        {
+          "id": "M02_total_bytes_plus_1",
+          "caught": true
+        },
+        {
+          "id": "M03_body_file_targeted_sha_drift",
+          "caught": true
+        },
+        {
+          "id": "M04_body_file_removed",
+          "caught": true
+        },
+        {
+          "id": "M05_manifest_phantom_entry",
+          "caught": true
+        },
+        {
+          "id": "M06_case_variant_duplicate",
+          "caught": true
+        }
+      ]
+    }
+  ],
+  "note": "Self-referential task11 MANIFEST/SHA-list hashes are intentionally omitted here to keep this log invariant under finalize; see 08-MANIFEST.json / 09-SHA256SUMS.txt",
+  "task11_current_statistics_source": "08-MANIFEST.json and 09-SHA256SUMS.txt (intentionally not duplicated here to avoid self-reference)"
+}

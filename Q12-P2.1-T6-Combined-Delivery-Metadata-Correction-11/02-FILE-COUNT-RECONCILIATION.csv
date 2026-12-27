@@ -1,0 +1,5 @@
+﻿package,manifest_file,file_count_field_original,body_file_count,manifest_file_count,sha_list_file_count,total_file_count,sha_list_entry_count_field_name,sha_list_entry_count_field_original,sha_list_entry_count_actual,sha_list_entry_count_corrected,count_convention_ok,note
+08,MANIFEST.json,690,690,1,1,692,NOT_DECLARED,NOT_DECLARED,691,691,True,OK: manifest counts consistent
+09,13-MANIFEST.json,168,168,1,1,170,sha256sums_entry_count,169,169,169,True,OK: manifest counts consistent
+10,11-MANIFEST.json,18,18,1,1,20,sha_list_entry_count,18,19,19,False,DEFECT: sha_list_entry_count=18 should be 19 (body 18 + manifest 1)
+11,08-MANIFEST.json,17,17,1,1,19,sha_list_entry_count,18,18,18,True,OK: task11 errata package counts consistent (body + manifest + sha list)

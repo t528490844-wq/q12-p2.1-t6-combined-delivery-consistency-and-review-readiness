@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q12-P2.1-T6 Combined Delivery Metadata Correction 11</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:920px;margin:32px auto;padding:0 20px;line-height:1.65;color:#1c2430;background:#fbfcfe}
+h1{font-size:1.5rem;border-bottom:2px solid #2b5ea8;padding-bottom:10px}
+h2{font-size:1.1rem;margin-top:28px;color:#2b5ea8}
+code{background:#eef2f8;padding:1px 5px;border-radius:4px;font-size:.92em}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{border:1px solid #d6dde8;padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#eef3fa}
+a{color:#1d5bb6;text-decoration:none}
+a:hover{text-decoration:underline}
+.badge{display:inline-block;background:#fff4e5;border:1px solid #e0a44a;color:#8a4b00;padding:2px 8px;border-radius:4px;font-size:.85rem}
+</style>
+</head>
+<body>
+<h1>Q12-P2.1-T6-COMBINED-DELIVERY-METADATA-CORRECTION-11</h1>
+<p>任务 10 合并交付元数据勘误与发布闭环 · 独立勘误包（不覆盖任务 08/09/10 原始公开证据）</p>
+<p><span class="badge">G-P2F-PROOF = NOT PASS</span> <span class="badge">G2_authorized = false</span> <span class="badge">无新增数学证明证据</span></p>
+
+<h2>核心入口</h2>
+<table>
+<tr><th>文件</th><th>说明</th></tr>
+<tr><td><a href="00-READ-FIRST.md">00-READ-FIRST.md</a></td><td>首读说明与核心勘误摘要</td></tr>
+<tr><td><a href="01-METADATA-CORRECTION-REPORT.md">01-METADATA-CORRECTION-REPORT.md</a></td><td>A/B/C 最终勘误报告</td></tr>
+<tr><td><a href="08-MANIFEST.json">08-MANIFEST.json</a></td><td>本勘误包 Manifest（显式计数与字节口径）</td></tr>
+<tr><td><a href="09-SHA256SUMS.txt">09-SHA256SUMS.txt</a></td><td>本勘误包 SHA-256 清单（含 Manifest，不含自身）</td></tr>
+<tr><td><a href="06-AUTOMATED-VALIDATION-RESULTS.md">06-AUTOMATED-VALIDATION-RESULTS.md</a></td><td>12/12 自动校验与 6 类反向变异测试</td></tr>
+</table>
+
+<h2>勘误要点</h2>
+<ul>
+<li><b>A 计数</b>：任务 10 实际 20 文件 = 主体 18 + Manifest 1 + SHA清单 1；SHA清单 19 条。原 <code>sha_list_entry_count=18</code> 少计 1，修正为 <b>19</b>。</li>
+<li><b>B 字节</b>：主体 328,222 B + Manifest 3,861 B + SHA清单 1,793 B = <b>333,876 B</b>（20 文件总计）。原 <code>total_bytes=328222</code> 仅为主体字节。</li>
+<li><b>C ISS-10</b>：<code>LOCAL_ONLY_AWAITING_TRAE_PUBLISH</code> → <code>PUBLISHED_GITHUB_PAGES_VERIFIED</code>（仅状态更新，历史状态与依据完整保留）。</li>
+</ul>
+
+<h2>对账与证据文件</h2>
+<table>
+<tr><th>文件</th><th>说明</th></tr>
+<tr><td><a href="02-FILE-COUNT-RECONCILIATION.csv">02-FILE-COUNT-RECONCILIATION.csv</a></td><td>08/09/10/11 文件数量口径对账</td></tr>
+<tr><td><a href="03-BYTE-COUNT-RECONCILIATION.csv">03-BYTE-COUNT-RECONCILIATION.csv</a></td><td>任务 10 逐文件字节数 + 08/09/10 汇总</td></tr>
+<tr><td><a href="04-SHA256-VERIFICATION.csv">04-SHA256-VERIFICATION.csv</a></td><td>任务 10 逐文件 SHA-256 与公开直链比对</td></tr>
+<tr><td><a href="05-ISSUE-STATUS-RECONCILIATION.csv">05-ISSUE-STATUS-RECONCILIATION.csv</a></td><td>11 项问题状态对账</td></tr>
+<tr><td><a href="07-UNRESOLVED-ISSUES.md">07-UNRESOLVED-ISSUES.md</a></td><td>现行未解决问题表（保留历史状态）</td></tr>
+<tr><td><a href="10-REPRODUCE.md">10-REPRODUCE.md</a></td><td>复现步骤</td></tr>
+<tr><td><a href="corrected-task10-reference/11-MANIFEST.corrected.json">corrected-task10-reference/11-MANIFEST.corrected.json</a></td><td>任务 10 建议修正元数据（不覆盖原包）</td></tr>
+<tr><td><a href="corrected-task10-reference/00-READ-FIRST.metadata-addendum.md">corrected-task10-reference/00-READ-FIRST.metadata-addendum.md</a></td><td>任务 10 首读说明勘误附录</td></tr>
+<tr><td><a href="logs/public-task10-verification.json">logs/public-task10-verification.json</a></td><td>任务 10 公开发布实测记录（ISS-10 依据）</td></tr>
+<tr><td><a href="logs/validation-results.json">logs/validation-results.json</a></td><td>自动校验结构化结果</td></tr>
+</table>
+
+<p>任务 10 原始公开包：<a href="../Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/00-READ-FIRST.md">Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/</a></p>
+</body>
+</html>

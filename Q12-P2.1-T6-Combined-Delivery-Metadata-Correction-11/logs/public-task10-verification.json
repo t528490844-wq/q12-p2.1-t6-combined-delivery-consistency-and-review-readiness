@@ -1,0 +1,70 @@
+{
+  "checked_utc": "2026-12-27T04:51:51Z",
+  "entry": "https://t528490844-wq.github.io/q12-p2.1-t6-combined-delivery-consistency-and-review-readiness/",
+  "all_ok": true,
+  "rows": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 13150,
+      "sha256": "2012a05f8f30063772c93788ad29708ac6ab3af3bb13cb83d84307202a47d9be",
+      "local_match": "N/A_SITE_ENTRY"
+    },
+    {
+      "path": "Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/00-READ-FIRST.md",
+      "status": 200,
+      "bytes": 2454,
+      "sha256": "698ea02e901388c6a2b7d2d4200778dbc67d8695b266f732f1034d98282b9488",
+      "local_match": true
+    },
+    {
+      "path": "Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/01-COMBINED-DELIVERY-SELF-AUDIT.md",
+      "status": 200,
+      "bytes": 7116,
+      "sha256": "c3d56ab60c932a8d942db5a5b19a3401327a4cd68dd8c8ce7e3022985f2c1c37",
+      "local_match": true
+    },
+    {
+      "path": "Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/09-UNRESOLVED-ISSUES.md",
+      "status": 200,
+      "bytes": 4316,
+      "sha256": "675b6cf0d823790a126ea1b1aa10a3061fbf8393e3ee961be9b965e8b3de3df9",
+      "local_match": true
+    },
+    {
+      "path": "Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/11-MANIFEST.json",
+      "status": 200,
+      "bytes": 3861,
+      "sha256": "650a5dd1da76f8add354ff53f46be297a6bcad18501b466ab8ed2cb26612416c",
+      "local_match": true
+    },
+    {
+      "path": "Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/12-SHA256SUMS.txt",
+      "status": 200,
+      "bytes": 1793,
+      "sha256": "ed9a819315faad8fd01617c30ed1c65df856ceb0a0b25e0a1122840df07211aa",
+      "local_match": true
+    },
+    {
+      "path": "Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/02-18-PART-CROSS-CHECK.csv",
+      "status": 200,
+      "bytes": 10114,
+      "sha256": "5f7306f32893ffa0a3e3c51479b330e7ceec8f9a4c86873aeaa2b5639f137c7c",
+      "local_match": true
+    },
+    {
+      "path": "Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/03-34-RUN-CROSS-MAPPING.csv",
+      "status": 200,
+      "bytes": 59178,
+      "sha256": "674525eeea7c7581de368c630f9d346c66def9b230e297ca4a8d0eec07f05f32",
+      "local_match": true
+    },
+    {
+      "path": "Q12-P2.1-T6-Combined-Delivery-Consistency-And-Review-Readiness-10/05-216-OBLIGATION-CROSS-CHECK.csv",
+      "status": 200,
+      "bytes": 82633,
+      "sha256": "2a5d845f2a4c1a7b0582a7d2498bdd2e812f36bc9ead08a83558d7ea09a3e2e9",
+      "local_match": true
+    }
+  ]
+}
