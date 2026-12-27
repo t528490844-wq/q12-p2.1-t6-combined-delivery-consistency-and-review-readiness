@@ -1,0 +1,239 @@
+{
+  "network_checked": true,
+  "checked_utc": "2026-12-27T04:19:07Z",
+  "packages": {
+    "08": {
+      "entry": "https://t528490844-wq.github.io/q12-p2.1-t6-audit-findings-correction-and-evidence-closure/",
+      "prefix": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/",
+      "rows": [
+        {
+          "path": "index.html",
+          "status": 200,
+          "bytes": 323819,
+          "sha256": "920f8e46819dfa64a5b6ef151b4567b92c6736ee83678f2a0488ee14b03deda9",
+          "local_match": null,
+          "note": "site entry page (auxiliary, not in package SHA list)"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/SHA256SUMS.txt",
+          "status": 200,
+          "bytes": 104814,
+          "sha256": "5f1dab7e9ae3b16ce0156ae31009de685951874df94bf693b0767cda06a3e74d",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/MANIFEST.json",
+          "status": 200,
+          "bytes": 218938,
+          "sha256": "bfdfca62a9ff4ab2eb204106e13cf7b17dcc5bc4a6da106eaac5c49e8ee98ae7",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/README.md",
+          "status": 200,
+          "bytes": 6007,
+          "sha256": "c588e59ab16d85e7e48454f2eea2419a1eb15a89ba33a7a3f3c25074ff368081",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/FINAL-AUDIT-FINDINGS-CORRECTION-REPORT.md",
+          "status": 200,
+          "bytes": 16929,
+          "sha256": "df3da4c0449b7cba628c63dc5b19e9beee44951f9bbf3ca2cf02e16d3ccd447a",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/01-18-PART-STATUS-CORRECTION.md",
+          "status": 200,
+          "bytes": 6533,
+          "sha256": "d50f783c13cb9c3e18d435fa3cd0d9cfabc7bfc918443ac2424025638c92fb6d",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/02-18-PART-STATUS-RECOUNT.csv",
+          "status": 200,
+          "bytes": 4055,
+          "sha256": "aaa865485c0c80ad0d3946b87f6794012b35a7686c3e27b7fcaab4e7614aa919",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/04-34-RUN-INDEX.csv",
+          "status": 200,
+          "bytes": 19936,
+          "sha256": "14ac3f62cd3da8249c85a2122a23788c813f2a01690151b15688f5ec8794bff2",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/05-TORSO-EVIDENCE-STRENGTH-CORRECTION.md",
+          "status": 200,
+          "bytes": 4720,
+          "sha256": "84bb7f89846d5d8ca72aabbc0b27ba2929f535af77732d7275634f0ed9e99fab",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/06-HEAD-STATUS-AND-PROOF-BOUNDARY-CORRECTION.md",
+          "status": 200,
+          "bytes": 2667,
+          "sha256": "1cb3475eed07663247aa2f9c8963660b935974b31067726357f51135c708f80e",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/07-RESEARCH-DEPENDENCY-CLOSURE.md",
+          "status": 200,
+          "bytes": 8582,
+          "sha256": "c99ef08f474e47fd306cc270d50d25526a78c3ec518b375fcf7f7fadb767381a",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/08-RESEARCH-SCRIPT-REPRODUCTION-RESULTS.csv",
+          "status": 200,
+          "bytes": 3025,
+          "sha256": "f930cef02b462253a0e23242430cbe48a3913a33d9d9d0e887a88572c2ea54d6",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/09-216-OBLIGATION-EVIDENCE-TRACEABILITY.csv",
+          "status": 200,
+          "bytes": 182807,
+          "sha256": "542b7bd025f607896cd10b7e202356adbb08247943fab70f988765957ae7b3b9",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/11-AUTOMATED-CONSISTENCY-TEST-REPORT.md",
+          "status": 200,
+          "bytes": 6293,
+          "sha256": "e346a1ea9d6355d2a1ce03eedf7e751c42acfd0c516fea980979c3543d44b0fc",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08/13-UNRESOLVED-ISSUES.md",
+          "status": 200,
+          "bytes": 2962,
+          "sha256": "1cb240c800f23ac46c45bd93a0f9875d8cba885914b997e1830843ed2f2c470b",
+          "local_match": true,
+          "note": "public direct link"
+        }
+      ],
+      "core_checked": 14,
+      "all_ok": true
+    },
+    "09": {
+      "entry": "https://t528490844-wq.github.io/q12-p2.1-t6-run-ledger-semantic-correction-and-validation/",
+      "prefix": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/",
+      "rows": [
+        {
+          "path": "index.html",
+          "status": 200,
+          "bytes": 80490,
+          "sha256": "618799e106dc8434d2066e7b9a41c47702cc997f1155b1a6aba898046afc1333",
+          "local_match": null,
+          "note": "site entry page (auxiliary, not in package SHA list)"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/14-SHA256SUMS.txt",
+          "status": 200,
+          "bytes": 23823,
+          "sha256": "086ec7ae44f722cefe5266ff2f484781d2043db5965375e29e85f5b470d307cc",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/13-MANIFEST.json",
+          "status": 200,
+          "bytes": 36242,
+          "sha256": "1f642af9bb6c696394bc89dfcf41fcb1cf5fdeae55c0539dbb4925f4320e474d",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/00-READ-FIRST.md",
+          "status": 200,
+          "bytes": 2900,
+          "sha256": "3753d4be96db9ae207b8d8b38ef493d28b6f048512107ecb651ca3fc79b542b5",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/01-RUN-05-FORENSIC-INVESTIGATION.md",
+          "status": 200,
+          "bytes": 7910,
+          "sha256": "6c4d9ec70ccce0b98d6d503875332274ce38828b3b96caafcd1a88783393394d",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/03-RUN-05-CLASSIFICATION-DECISION.md",
+          "status": 200,
+          "bytes": 3141,
+          "sha256": "adf4320f142fb0c7b4d32611ed19460c622a1fd4a55ddf9eb1f9d0481fd046fb",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/04-RUN-INDEX-CORRECTED.csv",
+          "status": 200,
+          "bytes": 26669,
+          "sha256": "c21099a6817a29ac5507c50186e9738b8e43ce7dc5093691c0abc8a81eb08d53",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/05-RUN-CLASSIFICATION-RECONCILIATION.md",
+          "status": 200,
+          "bytes": 2827,
+          "sha256": "93833099ec305dee8b9b415b90bda2c536bf4ebe49cb153021084423bd03eb4f",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/06-RUN-COUNT-RECALCULATION.json",
+          "status": 200,
+          "bytes": 3823,
+          "sha256": "ff2450ec299928e543885e6bb5fced82770e54356ed34944fe5f82a4e5c847e8",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/09-NEGATIVE-TEST-RESULTS.md",
+          "status": 200,
+          "bytes": 3994,
+          "sha256": "95c83a04a1828846a4e58953357681589611172825170223dd1ac994127933d7",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/12-FINAL-CORRECTION-REPORT.md",
+          "status": 200,
+          "bytes": 2981,
+          "sha256": "101edda70d4c9be687f3cb64ff7758caf9152d62b7b21db10663ef00204c6ac1",
+          "local_match": true,
+          "note": "public direct link"
+        },
+        {
+          "path": "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09/tests/negative-test-results.json",
+          "status": 200,
+          "bytes": 6235,
+          "sha256": "e8c6294586abda2d904d7e83693a028741ab54096330f7e12b73d15bedb49f80",
+          "local_match": true,
+          "note": "public direct link"
+        }
+      ],
+      "core_checked": 11,
+      "all_ok": true
+    }
+  },
+  "all_ok": true
+}

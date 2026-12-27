@@ -1,0 +1,1406 @@
+{
+  "schema": "q12-t6-combined-self-check-results/v1",
+  "task": "Q12-P2.1-T6-COMBINED-DELIVERY-CONSISTENCY-AND-REVIEW-READINESS-10",
+  "generated_utc": "2026-12-27T04:19:07Z",
+  "command": "python -X utf8 -I -B scripts/combined_self_check.py --network",
+  "exit_code": 0,
+  "input_file_count": 52,
+  "input_files": [
+    {
+      "input": "08/README.md",
+      "bytes": 6007,
+      "sha256": "c588e59ab16d85e7e48454f2eea2419a1eb15a89ba33a7a3f3c25074ff368081"
+    },
+    {
+      "input": "08/FINAL-AUDIT-FINDINGS-CORRECTION-REPORT.md",
+      "bytes": 16929,
+      "sha256": "df3da4c0449b7cba628c63dc5b19e9beee44951f9bbf3ca2cf02e16d3ccd447a"
+    },
+    {
+      "input": "08/01-18-PART-STATUS-CORRECTION.md",
+      "bytes": 6533,
+      "sha256": "d50f783c13cb9c3e18d435fa3cd0d9cfabc7bfc918443ac2424025638c92fb6d"
+    },
+    {
+      "input": "08/02-18-PART-STATUS-RECOUNT.csv",
+      "bytes": 4055,
+      "sha256": "aaa865485c0c80ad0d3946b87f6794012b35a7686c3e27b7fcaab4e7614aa919"
+    },
+    {
+      "input": "08/03-RUN-COUNT-AND-EXECUTION-RECONCILIATION.md",
+      "bytes": 2579,
+      "sha256": "d735adb3b1bd0673cf8db81b558ef63f7c0c8ba62db545f8779ec748ce89aa4e"
+    },
+    {
+      "input": "08/04-34-RUN-INDEX.csv",
+      "bytes": 19936,
+      "sha256": "14ac3f62cd3da8249c85a2122a23788c813f2a01690151b15688f5ec8794bff2"
+    },
+    {
+      "input": "08/05-TORSO-EVIDENCE-STRENGTH-CORRECTION.md",
+      "bytes": 4720,
+      "sha256": "84bb7f89846d5d8ca72aabbc0b27ba2929f535af77732d7275634f0ed9e99fab"
+    },
+    {
+      "input": "08/06-HEAD-STATUS-AND-PROOF-BOUNDARY-CORRECTION.md",
+      "bytes": 2667,
+      "sha256": "1cb3475eed07663247aa2f9c8963660b935974b31067726357f51135c708f80e"
+    },
+    {
+      "input": "08/07-RESEARCH-DEPENDENCY-CLOSURE.md",
+      "bytes": 8582,
+      "sha256": "c99ef08f474e47fd306cc270d50d25526a78c3ec518b375fcf7f7fadb767381a"
+    },
+    {
+      "input": "08/08-RESEARCH-SCRIPT-REPRODUCTION-RESULTS.csv",
+      "bytes": 3025,
+      "sha256": "f930cef02b462253a0e23242430cbe48a3913a33d9d9d0e887a88572c2ea54d6"
+    },
+    {
+      "input": "08/09-216-OBLIGATION-EVIDENCE-TRACEABILITY.csv",
+      "bytes": 182807,
+      "sha256": "542b7bd025f607896cd10b7e202356adbb08247943fab70f988765957ae7b3b9"
+    },
+    {
+      "input": "08/10-14-GATE-STATUS-CONSISTENCY.md",
+      "bytes": 2709,
+      "sha256": "a911e196e144b80a0bb1228c69f5d245990897304a930caadabd41d4c76114c7"
+    },
+    {
+      "input": "08/11-AUTOMATED-CONSISTENCY-TEST-REPORT.md",
+      "bytes": 6293,
+      "sha256": "e346a1ea9d6355d2a1ce03eedf7e751c42acfd0c516fea980979c3543d44b0fc"
+    },
+    {
+      "input": "08/12-ORIGINAL-TO-CORRECTED-DIFF.md",
+      "bytes": 7486,
+      "sha256": "36424f3555be548f1c992161228b42bd1786f8478414c7014e8622c1e174a263"
+    },
+    {
+      "input": "08/13-UNRESOLVED-ISSUES.md",
+      "bytes": 2962,
+      "sha256": "1cb240c800f23ac46c45bd93a0f9875d8cba885914b997e1830843ed2f2c470b"
+    },
+    {
+      "input": "08/MANIFEST.json",
+      "bytes": 218938,
+      "sha256": "bfdfca62a9ff4ab2eb204106e13cf7b17dcc5bc4a6da106eaac5c49e8ee98ae7"
+    },
+    {
+      "input": "08/SHA256SUMS.txt",
+      "bytes": 104814,
+      "sha256": "5f1dab7e9ae3b16ce0156ae31009de685951874df94bf693b0767cda06a3e74d"
+    },
+    {
+      "input": "08/corrected-output/cross_18_corrected/result.json",
+      "bytes": 12913,
+      "sha256": "0974585a000883013fecf270cd5e32e68c3af5fbffd357619e189e5dfa03e05f"
+    },
+    {
+      "input": "08/corrected-output/torso_global_corrected/result.json",
+      "bytes": 24923,
+      "sha256": "ff78fd6f3fba00a30ce0597ff2eb49d6e6e553ff8e985526faac490cf8a9d147"
+    },
+    {
+      "input": "08/correction-scripts/inputs/proof_status_inputs.json",
+      "bytes": 10937,
+      "sha256": "0b87fb8449cfaec207493504705d9335b30a4a457e81f26ed6f6093b7e6e7947"
+    },
+    {
+      "input": "08/correction-logs/00_prepare_inputs.json",
+      "bytes": 4621,
+      "sha256": "be2c5082f89384b169ce24abdb68d7c9d9fb622d0f14a364bfe70bf0ba63fdbe"
+    },
+    {
+      "input": "08/correction-logs/correction_02_result.json",
+      "bytes": 44078,
+      "sha256": "0b49f3b73f4afa638bcd0d93039988583e04b109c32fda69bbb46ca420ed396b"
+    },
+    {
+      "input": "08/correction-logs/216-evidence-dependency-graph.json",
+      "bytes": 181891,
+      "sha256": "838229975630d46ce27290ebab0f01056cb6cfa58b385788910bfd642b5c7f35"
+    },
+    {
+      "input": "08/correction-logs/consistency-check-positive.json",
+      "bytes": 4490,
+      "sha256": "b542d35ff443dbeb765526bf81d4afecf32f2fe335d869c076d9cc88f8cb2313"
+    },
+    {
+      "input": "08/tests/mutation-test-results.json",
+      "bytes": 7015,
+      "sha256": "27cf3e966a347a9d8f5d84267620ac6a68b1e6c38f455f55493c37be99577807"
+    },
+    {
+      "input": "08/reproduction/reproduction-results.json",
+      "bytes": 31120,
+      "sha256": "87f654fe7fcd37b197f826cf52e996b1bdb7806dcee73aca30e7a4294292f755"
+    },
+    {
+      "input": "08/deps-readonly/DEPENDENCY-PROVENANCE.json",
+      "bytes": 7817,
+      "sha256": "614b08f14a7d8031ca7326e3ed352fe0c795fb44a46739126336263c0cadca14"
+    },
+    {
+      "input": "08/inputs-readonly/t6-original/PROOF-OBLIGATION-MATRIX-216.json",
+      "bytes": 1990624,
+      "sha256": "77eddbf54df03b8931b887f7262f154b9f370c3e95dfcc4958ddcac35b14f764"
+    },
+    {
+      "input": "08/inputs-readonly/t6-original/PROOF-CERTIFICATE-INDEX.json",
+      "bytes": 12218,
+      "sha256": "bd67499bb494d51f34c7b79dc968a48f132c38690a18b52c4d5632995ef7425a"
+    },
+    {
+      "input": "08/inputs-readonly/glm-audit/09-18-PART-STATUS-COUNT-DISCREPANCY.md",
+      "bytes": 4249,
+      "sha256": "a0a92bb7b5a9cc8d42bae0a3d63b291a0e88dcd5cd93ae56419525c6bb7068e4"
+    },
+    {
+      "input": "09/00-READ-FIRST.md",
+      "bytes": 2900,
+      "sha256": "3753d4be96db9ae207b8d8b38ef493d28b6f048512107ecb651ca3fc79b542b5"
+    },
+    {
+      "input": "09/01-RUN-05-FORENSIC-INVESTIGATION.md",
+      "bytes": 7910,
+      "sha256": "6c4d9ec70ccce0b98d6d503875332274ce38828b3b96caafcd1a88783393394d"
+    },
+    {
+      "input": "09/02-RUN-STATUS-SEMANTICS.md",
+      "bytes": 3215,
+      "sha256": "c916561da5daec51cec15bd963e310a0fc61f0404216bfc6ac795bc2dee2749c"
+    },
+    {
+      "input": "09/03-RUN-05-CLASSIFICATION-DECISION.md",
+      "bytes": 3141,
+      "sha256": "adf4320f142fb0c7b4d32611ed19460c622a1fd4a55ddf9eb1f9d0481fd046fb"
+    },
+    {
+      "input": "09/04-RUN-INDEX-CORRECTED.csv",
+      "bytes": 26669,
+      "sha256": "c21099a6817a29ac5507c50186e9738b8e43ce7dc5093691c0abc8a81eb08d53"
+    },
+    {
+      "input": "09/05-RUN-CLASSIFICATION-RECONCILIATION.md",
+      "bytes": 2827,
+      "sha256": "93833099ec305dee8b9b415b90bda2c536bf4ebe49cb153021084423bd03eb4f"
+    },
+    {
+      "input": "09/06-RUN-COUNT-RECALCULATION.json",
+      "bytes": 3823,
+      "sha256": "ff2450ec299928e543885e6bb5fced82770e54356ed34944fe5f82a4e5c847e8"
+    },
+    {
+      "input": "09/07-CONSISTENCY-CHECK-CHANGES.md",
+      "bytes": 2633,
+      "sha256": "1d91b41dcda0030704f0ccd5a0d6a50d73e9d3df8dd157ee733d1f9539fddfee"
+    },
+    {
+      "input": "09/08-NEGATIVE-TEST-CASES.csv",
+      "bytes": 2922,
+      "sha256": "d943d677528a3da6aea14a180748dcdd8dd09feac8a29f4fe04d41f8ec0191c1"
+    },
+    {
+      "input": "09/09-NEGATIVE-TEST-RESULTS.md",
+      "bytes": 3994,
+      "sha256": "95c83a04a1828846a4e58953357681589611172825170223dd1ac994127933d7"
+    },
+    {
+      "input": "09/10-ORIGINAL-EVIDENCE-MAP.csv",
+      "bytes": 75364,
+      "sha256": "a24cc462494de32652f1177d230f24855a0ca4b6daa4abba1ae7914f0c2ac1f6"
+    },
+    {
+      "input": "09/11-UNRESOLVED-ISSUES.md",
+      "bytes": 1558,
+      "sha256": "4caab4a2edf44dfa36c5371b5d3117c810ed79f41aadb6908bac6791b7128780"
+    },
+    {
+      "input": "09/12-FINAL-CORRECTION-REPORT.md",
+      "bytes": 2981,
+      "sha256": "101edda70d4c9be687f3cb64ff7758caf9152d62b7b21db10663ef00204c6ac1"
+    },
+    {
+      "input": "09/13-MANIFEST.json",
+      "bytes": 36242,
+      "sha256": "1f642af9bb6c696394bc89dfcf41fcb1cf5fdeae55c0539dbb4925f4320e474d"
+    },
+    {
+      "input": "09/14-SHA256SUMS.txt",
+      "bytes": 23823,
+      "sha256": "086ec7ae44f722cefe5266ff2f484781d2043db5965375e29e85f5b470d307cc"
+    },
+    {
+      "input": "09/15-REPRODUCE.md",
+      "bytes": 2130,
+      "sha256": "ac66b8b4bed451d1a1b80a1cafd8273f984cea7221e58840037c1299398cdf00"
+    },
+    {
+      "input": "09/logs/consistency-check-positive.json",
+      "bytes": 2197,
+      "sha256": "722bd19f1bcfcedde1a7589e7e5a45a55d709ee6c54ff56cb263323f7fcb92c5"
+    },
+    {
+      "input": "09/tests/negative-test-results.json",
+      "bytes": 6235,
+      "sha256": "e8c6294586abda2d904d7e83693a028741ab54096330f7e12b73d15bedb49f80"
+    },
+    {
+      "input": "09/evidence-readonly/EVIDENCE-PROVENANCE.json",
+      "bytes": 108248,
+      "sha256": "f0bcc5c8a5a2a1cebe0a28ce07b7451d0fe82691ff2700da81bccc40f4d7ed64"
+    },
+    {
+      "input": "09/evidence-readonly/baseline-08/04-34-RUN-INDEX.csv",
+      "bytes": 19936,
+      "sha256": "14ac3f62cd3da8249c85a2122a23788c813f2a01690151b15688f5ec8794bff2"
+    },
+    {
+      "input": "09/evidence-readonly/baseline-08/consistency_check.py",
+      "bytes": 23513,
+      "sha256": "a8d97222705628005afcee269d833fddf9102b9f6044f0c118007e37a4792c1f"
+    },
+    {
+      "input": "09/evidence-readonly/run05-v2-script/t6_clav_exact.py",
+      "bytes": 9813,
+      "sha256": "2e84072514ce37b4b235038cbf76afa039fcb404ad62df1a0c8472a2d1056c9d"
+    }
+  ],
+  "check_count": 24,
+  "passed": 24,
+  "failed": [],
+  "checks": [
+    {
+      "id": "I01_08_integrity",
+      "ok": true,
+      "detail": {
+        "package": "08",
+        "root": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08",
+        "actual_file_count": 692,
+        "actual_bytes": 15865589,
+        "body_file_count": 690,
+        "manifest_file": "MANIFEST.json",
+        "sha_list_file": "SHA256SUMS.txt",
+        "manifest_entry_count": 690,
+        "sha_list_entry_count": 691,
+        "manifest_excluded": [
+          "MANIFEST.json",
+          "SHA256SUMS.txt"
+        ],
+        "sha_list_excluded": [
+          "SHA256SUMS.txt"
+        ],
+        "count_equation": "692 = 690 + 1(MANIFEST) + 1(SHA256SUMS)",
+        "only_actual_vs_sums": [],
+        "only_sums_vs_actual": [],
+        "unlisted_in_manifest": [],
+        "sums_hash_mismatches": [],
+        "manifest_hash_mismatches": [],
+        "manifest_sha256": "bfdfca62a9ff4ab2eb204106e13cf7b17dcc5bc4a6da106eaac5c49e8ee98ae7",
+        "sha_list_sha256": "5f1dab7e9ae3b16ce0156ae31009de685951874df94bf693b0767cda06a3e74d",
+        "all_ok": true
+      }
+    },
+    {
+      "id": "I02_09_integrity",
+      "ok": true,
+      "detail": {
+        "package": "09",
+        "root": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09",
+        "actual_file_count": 170,
+        "actual_bytes": 1135112,
+        "body_file_count": 168,
+        "manifest_file": "13-MANIFEST.json",
+        "sha_list_file": "14-SHA256SUMS.txt",
+        "manifest_entry_count": 168,
+        "sha_list_entry_count": 169,
+        "manifest_excluded": [
+          "13-MANIFEST.json",
+          "14-SHA256SUMS.txt"
+        ],
+        "sha_list_excluded": [
+          "14-SHA256SUMS.txt"
+        ],
+        "count_equation": "170 = 168 + 1(MANIFEST) + 1(SHA256SUMS)",
+        "only_actual_vs_sums": [],
+        "only_sums_vs_actual": [],
+        "unlisted_in_manifest": [],
+        "sums_hash_mismatches": [],
+        "manifest_hash_mismatches": [],
+        "manifest_sha256": "1f642af9bb6c696394bc89dfcf41fcb1cf5fdeae55c0539dbb4925f4320e474d",
+        "sha_list_sha256": "086ec7ae44f722cefe5266ff2f484781d2043db5965375e29e85f5b470d307cc",
+        "all_ok": true
+      }
+    },
+    {
+      "id": "I03_input_inventory",
+      "ok": true,
+      "detail": {
+        "count": 52,
+        "missing": []
+      }
+    },
+    {
+      "id": "A01_18part_counts",
+      "ok": true,
+      "detail": {
+        "PROVEN": 13,
+        "PARTIAL": 3,
+        "CONDITIONAL": 2
+      }
+    },
+    {
+      "id": "A02_18part_rows_consistent",
+      "ok": true,
+      "detail": {
+        "bad": []
+      }
+    },
+    {
+      "id": "A03_no_active_14_2_2_in_correction_outputs",
+      "ok": true,
+      "detail": {
+        "total_hits": 111,
+        "by_scope": {
+          "ACTIVE_CLAIM_CONFLICT": 0,
+          "ORIGINAL_OR_AUDIT_READONLY": 78,
+          "HISTORICAL_OR_DESCRIPTIVE": 33
+        },
+        "active_conflicts": []
+      }
+    },
+    {
+      "id": "B01_34_unique_runs",
+      "ok": true,
+      "detail": {
+        "08": 34,
+        "09": 34
+      }
+    },
+    {
+      "id": "B02_34_mapping_consistent",
+      "ok": true,
+      "detail": {
+        "bad": []
+      }
+    },
+    {
+      "id": "B03_old_24_9_1_to_new",
+      "ok": true,
+      "detail": {
+        "old": {
+          "FINAL_OK": 9,
+          "FAILED_ITERATION": 24,
+          "RETRACTED_SUPERSEDED_BY_v6": 1
+        },
+        "execution": {
+          "EXECUTION_SUCCESS": 11,
+          "EXECUTION_FAILED": 23,
+          "EXECUTION_INCOMPLETE": 0,
+          "EXECUTION_UNKNOWN": 0
+        },
+        "adoption": {
+          "FINAL_ACCEPTED": 9,
+          "INTERMEDIATE_ACCEPTED": 0,
+          "SUPERSEDED": 1,
+          "RETRACTED": 1,
+          "NOT_ADOPTED": 23,
+          "ADOPTION_UNKNOWN": 0
+        }
+      }
+    },
+    {
+      "id": "B04_only_run05_status_changed",
+      "ok": true,
+      "detail": {
+        "changed": [
+          "RUN-05"
+        ]
+      }
+    },
+    {
+      "id": "C01_run05_evidence_complete",
+      "ok": true,
+      "detail": {
+        "rows": 12,
+        "dimensions": [
+          "1_运行是否执行成功",
+          "2_运行器是否报告成功",
+          "3_数学结论是否正确",
+          "4_该版本是否最终采纳"
+        ]
+      }
+    },
+    {
+      "id": "D01_216_rows_and_hashes",
+      "ok": true,
+      "detail": {
+        "rows": 216,
+        "bad": [],
+        "bad_count": 0
+      }
+    },
+    {
+      "id": "D02_216_L1_L5_counts",
+      "ok": true,
+      "detail": {
+        "matrix_counts": {
+          "L1": 216,
+          "L2": 60,
+          "L3": 216,
+          "L4": 0,
+          "L5": 0
+        },
+        "csv_L2_true": 60
+      }
+    },
+    {
+      "id": "D03_09_no_216_conflict",
+      "ok": true,
+      "detail": {
+        "note": "09 does not alter 216 statuses; 09/11 states 18-part and 216 states unchanged"
+      }
+    },
+    {
+      "id": "E01_torso_no_hardcoded_coverage",
+      "ok": true,
+      "detail": {
+        "evidence": "08/09 read-only execution records"
+      }
+    },
+    {
+      "id": "E02_torso_115200_57600_explained",
+      "ok": true,
+      "detail": {
+        "evidence": "08/09 read-only execution records"
+      }
+    },
+    {
+      "id": "E03_torso_11174400_heuristic_not_strict",
+      "ok": true,
+      "detail": {
+        "evidence": "08/09 read-only execution records"
+      }
+    },
+    {
+      "id": "E04_head_486_boundary_and_partial",
+      "ok": true,
+      "detail": {
+        "evidence": "08/09 read-only execution records"
+      }
+    },
+    {
+      "id": "E05_head_not_hardcoded_proven",
+      "ok": true,
+      "detail": {
+        "evidence": "08/09 read-only execution records"
+      }
+    },
+    {
+      "id": "E06_9_of_9_repro_and_deps",
+      "ok": true,
+      "detail": {
+        "evidence": "08/09 read-only execution records"
+      }
+    },
+    {
+      "id": "E07_14_forward_and_mutation_records",
+      "ok": true,
+      "detail": {
+        "evidence": "08/09 read-only execution records"
+      }
+    },
+    {
+      "id": "E08_09_checker_and_negative_records",
+      "ok": true,
+      "detail": {
+        "evidence": "08/09 read-only execution records"
+      }
+    },
+    {
+      "id": "F01_cross_pack_baseline_anchor",
+      "ok": true,
+      "detail": {
+        "note": "09 baseline-08 copies byte-identical to 08 current files"
+      }
+    },
+    {
+      "id": "F02_public_core_links",
+      "ok": true,
+      "detail": {
+        "08": true,
+        "09": true
+      }
+    }
+  ],
+  "legacy_14_2_2_hits": [
+    {
+      "package": "08",
+      "path": "08/01-18-PART-STATUS-CORRECTION.md",
+      "line": 17,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| 原始 `t6_cross_18_parts.py:303` | PROVEN（硬编码） | 14 / 2 / 2（由硬编码矩阵统计） |"
+    },
+    {
+      "package": "08",
+      "path": "08/01-18-PART-STATUS-CORRECTION.md",
+      "line": 18,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| 原始 `T6_cross_18_v2/out__result.json` | PROVEN（继承硬编码） | 14 / 2 / 2 |"
+    },
+    {
+      "package": "08",
+      "path": "08/01-18-PART-STATUS-CORRECTION.md",
+      "line": 61,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "- 生成器根因：`build_t6_package.py` 在 434/639/845/870/954/1080 行硬编码了错误的 14/2/2 文案（并在 665 行硬编码运行次数 35），说明错误源自交付生成脚本而非仅一次笔误；该原始脚本同样只读保留。"
+    },
+    {
+      "package": "08",
+      "path": "08/01-18-PART-STATUS-CORRECTION.md",
+      "line": 66,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "- 反向变异：将 part 1 改回 `PROVEN`、将 README 计数改为 `PROVEN 14` 等变异均被 `C02` 检出（详见 `11-AUTOMATED-CONSISTENCY-TEST-REPORT.md`）。"
+    },
+    {
+      "package": "08",
+      "path": "08/11-AUTOMATED-CONSISTENCY-TEST-REPORT.md",
+      "line": 37,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| M01 | corrected cross18 result part 1 set back to PROVEN (counts 14/2/2) | `C02_c18_status_13_3_2` | 是 | `C02_c18_status_13_3_2`, `C06_head_partial_unified`, `C11_sha256sums_and_manifest` |"
+    },
+    {
+      "package": "08",
+      "path": "08/11-AUTOMATED-CONSISTENCY-TEST-REPORT.md",
+      "line": 38,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| M02 | README 18-part counts changed to PROVEN 14 / PARTIAL 2 | `C02_c18_status_13_3_2` | 是 | `C02_c18_status_13_3_2`, `C11_sha256sums_and_manifest` |"
+    },
+    {
+      "package": "08",
+      "path": "08/12-ORIGINAL-TO-CORRECTED-DIFF.md",
+      "line": 12,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| CORRECTION-01 | `12-execution-logs/T6_cross_18_v2/out__result.json` | `e7685222faee432e…` | part_status_matrix part 1 = PROVEN; status_counts = 14/2/2 | `corrected-output/cross_18_corrected/result.json` | `0974585a0008"
+    },
+    {
+      "package": "08",
+      "path": "08/12-ORIGINAL-TO-CORRECTED-DIFF.md",
+      "line": 14,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| CORRECTION-01 | `18-PART-CROSS-EXACTNESS-AUDIT.md` | `1b60f96a7f8810dd…` | lines 3, 28, 45 repeat 14/2/2 and 'remaining 14 parts' count | `01-18-PART-STATUS-CORRECTION.md; 02-18-PART-STATUS-RECOUNT.csv` | `aaa865485c0c"
+    },
+    {
+      "package": "08",
+      "path": "08/12-ORIGINAL-TO-CORRECTED-DIFF.md",
+      "line": 15,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| CORRECTION-01 | `G-P2F-PROOF-GATE-REASSESSMENT.md` | `562b8c5ccb256fcf…` | line 26 repeats 14 PROVEN / 2 PARTIAL / 2 CONDITIONAL | `10-14-GATE-STATUS-CONSISTENCY.md` | `a911e196e144b80a…` |"
+    },
+    {
+      "package": "08",
+      "path": "08/12-ORIGINAL-TO-CORRECTED-DIFF.md",
+      "line": 16,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| CORRECTION-01 | `INDEPENDENT-REPRODUCTION-REPORT.md` | `9d5a2bde66a93ed7…` | line 21 repeats 14/2/2 for T6_cross_18_v2 | `07-RESEARCH-DEPENDENCY-CLOSURE.md; 08-RESEARCH-SCRIPT-REPRODUCTION-RESULTS.csv` | `f930cef02b462"
+    },
+    {
+      "package": "08",
+      "path": "08/12-ORIGINAL-TO-CORRECTED-DIFF.md",
+      "line": 17,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| CORRECTION-01 | `PROOF-CERTIFICATE-INDEX.json` | `bd67499bb494d51f…` | line 229 claim repeats 14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17) | `01-18-PART-STATUS-CORRECTION.md` | `d50f783c13cb9c3e…` |"
+    },
+    {
+      "package": "08",
+      "path": "08/12-ORIGINAL-TO-CORRECTED-DIFF.md",
+      "line": 18,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "| CORRECTION-02 | `11-research-scripts-and-oracles/build_t6_package.py` | `94145a376adc8659…` | generator hardcodes 14/2/2 at lines 434/639/845/870/954/1080 and '35 runs' at line 665 | `03-RUN-COUNT-AND-EXECUTION-RECONCI"
+    },
+    {
+      "package": "08",
+      "path": "08/correction-logs/original-to-corrected-mapping.json",
+      "line": 15,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"part_status_matrix part 1 = PROVEN; status_counts = 14/2/2\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-logs/original-to-corrected-mapping.json",
+      "line": 33,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"lines 3, 28, 45 repeat 14/2/2 and 'remaining 14 parts' count\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-logs/original-to-corrected-mapping.json",
+      "line": 42,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"line 26 repeats 14 PROVEN / 2 PARTIAL / 2 CONDITIONAL\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-logs/original-to-corrected-mapping.json",
+      "line": 51,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"line 21 repeats 14/2/2 for T6_cross_18_v2\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-logs/original-to-corrected-mapping.json",
+      "line": 60,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"line 229 claim repeats 14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-logs/original-to-corrected-mapping.json",
+      "line": 69,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"generator hardcodes 14/2/2 at lines 434/639/845/870/954/1080 and '35 runs' at line 665\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 75,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "md.append(\"| 原始 `t6_cross_18_parts.py:303` | PROVEN（硬编码） | 14 / 2 / 2（由硬编码矩阵统计） |\")"
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 76,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "md.append(\"| 原始 `T6_cross_18_v2/out__result.json` | PROVEN（继承硬编码） | 14 / 2 / 2 |\")"
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 100,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "md.append(\"- 生成器根因：`build_t6_package.py` 在 434/639/845/870/954/1080 行硬编码了错误的 14/2/2 文案（并在 665 行硬编码运行次数 35），说明错误源自交付生成脚本而非仅一次笔误；该原始脚本同样只读保留。\\n\")"
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 103,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "md.append(\"- 反向变异：将 part 1 改回 `PROVEN`、将 README 计数改为 `PROVEN 14` 等变异均被 `C02` 检出（详见 `11-AUTOMATED-CONSISTENCY-TEST-REPORT.md`）。\")"
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 355,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"part_status_matrix part 1 = PROVEN; status_counts = 14/2/2\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 369,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"lines 3, 28, 45 repeat 14/2/2 and 'remaining 14 parts' count\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 376,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"line 26 repeats 14 PROVEN / 2 PARTIAL / 2 CONDITIONAL\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 383,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"line 21 repeats 14/2/2 for T6_cross_18_v2\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 390,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"line 229 claim repeats 14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)\","
+    },
+    {
+      "package": "08",
+      "path": "08/correction-scripts/correction_07_docs.py",
+      "line": 397,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"issue\": \"generator hardcodes 14/2/2 at lines 434/639/845/870/954/1080 and '35 runs' at line 665\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/09-18-PART-STATUS-COUNT-DISCREPANCY.md",
+      "line": 13,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `18-PART-CROSS-EXACTNESS-AUDIT.md` 第 3 行、第 28 行（汇总行） | —（汇总未点名） | 写 **14 / 2 / 2** |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/09-18-PART-STATUS-COUNT-DISCREPANCY.md",
+      "line": 14,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `README.md` 第 17 行 | —（未点名） | 写 **14 / 2 / 2**（\"2 PARTIAL（6,7）\"） |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/09-18-PART-STATUS-COUNT-DISCREPANCY.md",
+      "line": 15,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `G-P2F-PROOF-GATE-REASSESSMENT.md` 第 26 行 | — | 写 **14 / 2 / 2** |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/09-18-PART-STATUS-COUNT-DISCREPANCY.md",
+      "line": 16,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2/out__result.json` `part_status_matrix` part 1 | **PROVEN** | `status_counts` = **14 / 2 / 2** |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/09-18-PART-STATUS-COUNT-DISCREPANCY.md",
+      "line": 25,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 从 `out__result.json` `part_status_matrix` 重数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2`；"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/09-18-PART-STATUS-COUNT-DISCREPANCY.md",
+      "line": 32,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "3. 因此这是**结果 JSON 中一个硬编码字面量错误**，并被 README、18 部件文档汇总行、门禁报告逐层复述，形成\"明细 13/3/2 vs 汇总 14/2/2\"的真实统计错误（E 级）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/09-18-PART-STATUS-COUNT-DISCREPANCY.md",
+      "line": 35,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 但\"14 PROVEN\"不得作为事实引用；任何后续审查/裁定应以**逐行状态**（part 1 = PARTIAL；正确计数 13 PROVEN / 3 PARTIAL / 2 CONDITIONAL）为准，并要求 T6 交付方更正 `t6_cross_18_parts.py` 第 303 行、`out__result.json` `part_status_matrix`/`status_counts` 及 README/18 部件"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/10-18-PART-COMPOSITION-EXACTNESS-AUDIT.md",
+      "line": 18,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| 逐行状态 | 表内 part 1 = PARTIAL、6/7 = PARTIAL、16/17 = CONDITIONAL | 与 216 矩阵一致；**汇总计数 14/2/2 错误，正确为 13/3/2**（见 `09-18-PART-STATUS-COUNT-DISCREPANCY.md`） | E（对汇总） |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/10-18-PART-COMPOSITION-EXACTNESS-AUDIT.md",
+      "line": 30,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 逐行状态正确；汇总计数 14/2/2 为真实统计错误（见 09 报告），不影响组合精确性 PARTIAL 与门禁 NOT PASS 的结论。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/12-14-GATE-INDEPENDENT-RECHECK.md",
+      "line": 18,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| 8 | 研究证据真实性 | NOT PASS | **NOT PASS** | 固定点审计 110/110 通过、撤回记录保留（v2 保留、状态 RETRACTED）；但独立发现 README 第 43 行\"35 次运行\"与实际 34 次不符、18 部件汇总 14/2/2 与逐行 13/3/2 不符（真实统计错误）；上游未清零项不变 | A（结论）/E（缺陷证据） |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/12-14-GATE-INDEPENDENT-RECHECK.md",
+      "line": 30,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| 18 部件精确数学证明状态 | 14 PROVEN / 2 PARTIAL / 2 CONDITIONAL | **错误**；逐行正确为 13 / 3（1,6,7）/ 2（16,17）——见 09 报告 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/12-14-GATE-INDEPENDENT-RECHECK.md",
+      "line": 42,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 门禁 8 的\"研究证据真实性\"存在两项已证文档缺陷（README 35 vs 34、18 部件汇总 14/2/2 vs 13/3/2），均不改变 NOT PASS 结论，但须在后续引用前更正。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/15-RESEARCH-SCRIPT-REPRODUCTION-LOG.md",
+      "line": 23,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `t6_cross_18_parts.py` | `T6_cross_18_v2` | 0 | 逐字段相等（含 15 重叠见证、11 接缝、14/2/2 错误汇总） | 复现成功 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/15-RESEARCH-SCRIPT-REPRODUCTION-LOG.md",
+      "line": 30,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 复现再次确认 `t6_cross_18_parts.py` 会产出 `status_counts = {PROVEN:14, PARTIAL:2, CONDITIONAL:2}`——说明 14/2/2 是脚本硬编码的稳定输出（错误可复现，见 09 报告）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/EVIDENCE-INDEX.csv",
+      "line": 9,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "EV-08,18-part recount: md 13/3/2 vs result json 14/2/2; part 1 conflict,08-18-PART-STATUS-RECOUNT.csv,813,b9e7e70f7a26bc8eda186c91c19672a81c197c8119e49205f371a4aea51bc120,E"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/FINAL-INDEPENDENT-AUDIT-REPORT.md",
+      "line": 44,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "### Q8. 18 部件计数 14/2/2 与明细 13/3/2 矛盾属于哪类？正确计数是什么？"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/FINAL-INDEPENDENT-AUDIT-REPORT.md",
+      "line": 45,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "**真实统计错误（E）。** 逐行证据：18 部件文档明细表第 14 行 part 1=PARTIAL、HEAD 证明文档 PARTIAL、216 矩阵 `part_t6_verdicts[\"1\"]=PARTIAL`；唯一写 PROVEN 的是 `t6_cross_18_parts.py:303` 的硬编码，且同条证据字符串自述 `UG-HEAD-01-REMAIN … NOT-PROVEN`。不存在可解释的分类口径。正确计数（研究层）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/FINAL-INDEPENDENT-AUDIT-REPORT.md",
+      "line": 66,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| F-01 | 18 部件汇总 14/2/2 与逐行 13/3/2 矛盾（part 1 硬编码 PROVEN） | **真实统计错误** | E | 不改变门禁；汇总口径必须更正，不得引用\"14 PROVEN\" |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/README.md",
+      "line": 19,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| 18 部件计数矛盾 | **真实统计错误** | E | 逐行 13/3/2（part 1=PARTIAL）vs 汇总 14/2/2（脚本硬编码 part 1=PROVEN） |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 434,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 845,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 870,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 954,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 1080,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/18-PART-CROSS-EXACTNESS-AUDIT.md",
+      "line": 3,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/18-PART-CROSS-EXACTNESS-AUDIT.md",
+      "line": 28,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/G-P2F-PROOF-GATE-REASSESSMENT.md",
+      "line": 26,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/INDEPENDENT-REPRODUCTION-REPORT.md",
+      "line": 21,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/PROOF-CERTIFICATE-INDEX.json",
+      "line": 229,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 434,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 845,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 870,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 954,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 1080,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/18-PART-CROSS-EXACTNESS-AUDIT.md.txt",
+      "line": 3,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/18-PART-CROSS-EXACTNESS-AUDIT.md.txt",
+      "line": 28,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/G-P2F-PROOF-GATE-REASSESSMENT.md.txt",
+      "line": 26,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/INDEPENDENT-REPRODUCTION-REPORT.md.txt",
+      "line": 21,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-input/t6-public-snapshot/text-mirror/PROOF-CERTIFICATE-INDEX.json.txt",
+      "line": 229,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-repro/build_t6_package.py",
+      "line": 434,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-repro/build_t6_package.py",
+      "line": 845,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-repro/build_t6_package.py",
+      "line": 870,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-repro/build_t6_package.py",
+      "line": 954,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-repro/build_t6_package.py",
+      "line": 1080,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-runs/18part-recount.json",
+      "line": 148,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"README\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-runs/18part-recount.json",
+      "line": 149,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"18part_md_header\": \"14 PROVEN / 2 PARTIAL / 2 CONDITIONAL\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-runs/18part-recount.json",
+      "line": 150,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"18part_md_count_line\": \"PROVEN 14 / PARTIAL 2 / CONDITIONAL 2\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-runs/18part-recount.json",
+      "line": 161,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL\""
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-scripts/audit_02_recount.py",
+      "line": 64,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"summary_claims\": {\"README\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-scripts/audit_02_recount.py",
+      "line": 65,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"18part_md_header\": \"14 PROVEN / 2 PARTIAL / 2 CONDITIONAL\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-scripts/audit_02_recount.py",
+      "line": 66,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"18part_md_count_line\": \"PROVEN 14 / PARTIAL 2 / CONDITIONAL 2\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/glm-audit/audit-scripts/audit_09_finalize.py",
+      "line": 43,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "(\"EV-08\", \"18-part recount: md 13/3/2 vs result json 14/2/2; part 1 conflict\", \"08-18-PART-STATUS-RECOUNT.csv\", \"E\"),"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 434,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 845,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 870,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 954,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 1080,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/18-PART-CROSS-EXACTNESS-AUDIT.md",
+      "line": 3,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/18-PART-CROSS-EXACTNESS-AUDIT.md",
+      "line": 28,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/G-P2F-PROOF-GATE-REASSESSMENT.md",
+      "line": 26,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/INDEPENDENT-REPRODUCTION-REPORT.md",
+      "line": 21,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/PROOF-CERTIFICATE-INDEX.json",
+      "line": 229,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 434,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 845,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 870,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 954,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "line": 1080,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/18-PART-CROSS-EXACTNESS-AUDIT.md.txt",
+      "line": 3,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/18-PART-CROSS-EXACTNESS-AUDIT.md.txt",
+      "line": 28,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/G-P2F-PROOF-GATE-REASSESSMENT.md.txt",
+      "line": 26,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/INDEPENDENT-REPRODUCTION-REPORT.md.txt",
+      "line": 21,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "08",
+      "path": "08/inputs-readonly/t6-original/text-mirror/PROOF-CERTIFICATE-INDEX.json.txt",
+      "line": 229,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "08",
+      "path": "08/tests/mutation-test-results.json",
+      "line": 19,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"description\": \"corrected cross18 result part 1 set back to PROVEN (counts 14/2/2)\","
+    },
+    {
+      "package": "08",
+      "path": "08/tests/mutation-test-results.json",
+      "line": 32,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "\"description\": \"README 18-part counts changed to PROVEN 14 / PARTIAL 2\","
+    },
+    {
+      "package": "08",
+      "path": "08/tests/mutation_test.py",
+      "line": 84,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "s = rd(p).replace(\"PROVEN 13\", \"PROVEN 14\").replace(\"PARTIAL 3\", \"PARTIAL 2\")"
+    },
+    {
+      "package": "08",
+      "path": "08/tests/mutation_test.py",
+      "line": 201,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "(\"M01\", \"corrected cross18 result part 1 set back to PROVEN (counts 14/2/2)\", \"C02_c18_status_13_3_2\", mut_part1_proven, []),"
+    },
+    {
+      "package": "08",
+      "path": "08/tests/mutation_test.py",
+      "line": 202,
+      "scope": "HISTORICAL_OR_DESCRIPTIVE",
+      "text": "(\"M02\", \"README 18-part counts changed to PROVEN 14 / PARTIAL 2\", \"C02_c18_status_13_3_2\", mut_readme_counts, []),"
+    },
+    {
+      "package": "09",
+      "path": "09/evidence-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 434,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "\"claim\": \"14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升\","
+    },
+    {
+      "package": "09",
+      "path": "09/evidence-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 845,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- **整体状态：PARTIAL**（14 PROVEN / 2 PARTIAL / 2 CONDITIONAL；组合精确性不得由单部件推断）"
+    },
+    {
+      "package": "09",
+      "path": "09/evidence-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 870,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "计数：`PROVEN 14 / PARTIAL 2 / CONDITIONAL 2 / NOT-PROVEN 0 / NOT-RUN 0 / UNVERIFIED 0 / BLOCKED 0`（研究层；L4/L5 全为 NOT-RUN）。"
+    },
+    {
+      "package": "09",
+      "path": "09/evidence-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 954,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "| `T6_cross_18_v2` | `t6_cross_18_parts.py` | 0 | true | 14/2/2；15 重叠见证；11 接缝 |"
+    },
+    {
+      "package": "09",
+      "path": "09/evidence-readonly/t6-original/11-research-scripts-and-oracles/build_t6_package.py",
+      "line": 1080,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    },
+    {
+      "package": "09",
+      "path": "09/evidence-readonly/t6-original/G-P2F-PROOF-GATE-REASSESSMENT.md",
+      "line": 26,
+      "scope": "ORIGINAL_OR_AUDIT_READONLY",
+      "text": "- 18 部件精确数学证明状态：14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL。"
+    }
+  ],
+  "counts": {
+    "18part": {
+      "PROVEN": 13,
+      "PARTIAL": 3,
+      "CONDITIONAL": 2
+    },
+    "old_runs": {
+      "FINAL_OK": 9,
+      "FAILED_ITERATION": 24,
+      "RETRACTED_SUPERSEDED_BY_v6": 1
+    },
+    "new_execution": {
+      "EXECUTION_SUCCESS": 11,
+      "EXECUTION_FAILED": 23,
+      "EXECUTION_INCOMPLETE": 0,
+      "EXECUTION_UNKNOWN": 0
+    },
+    "new_adoption": {
+      "FINAL_ACCEPTED": 9,
+      "INTERMEDIATE_ACCEPTED": 0,
+      "SUPERSEDED": 1,
+      "RETRACTED": 1,
+      "NOT_ADOPTED": 23,
+      "ADOPTION_UNKNOWN": 0
+    },
+    "obligations": 216
+  },
+  "integrity": {
+    "08": {
+      "package": "08",
+      "root": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08",
+      "actual_file_count": 692,
+      "actual_bytes": 15865589,
+      "body_file_count": 690,
+      "manifest_file": "MANIFEST.json",
+      "sha_list_file": "SHA256SUMS.txt",
+      "manifest_entry_count": 690,
+      "sha_list_entry_count": 691,
+      "manifest_excluded": [
+        "MANIFEST.json",
+        "SHA256SUMS.txt"
+      ],
+      "sha_list_excluded": [
+        "SHA256SUMS.txt"
+      ],
+      "count_equation": "692 = 690 + 1(MANIFEST) + 1(SHA256SUMS)",
+      "only_actual_vs_sums": [],
+      "only_sums_vs_actual": [],
+      "unlisted_in_manifest": [],
+      "sums_hash_mismatches": [],
+      "manifest_hash_mismatches": [],
+      "manifest_sha256": "bfdfca62a9ff4ab2eb204106e13cf7b17dcc5bc4a6da106eaac5c49e8ee98ae7",
+      "sha_list_sha256": "5f1dab7e9ae3b16ce0156ae31009de685951874df94bf693b0767cda06a3e74d",
+      "all_ok": true
+    },
+    "09": {
+      "package": "09",
+      "root": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09",
+      "actual_file_count": 170,
+      "actual_bytes": 1135112,
+      "body_file_count": 168,
+      "manifest_file": "13-MANIFEST.json",
+      "sha_list_file": "14-SHA256SUMS.txt",
+      "manifest_entry_count": 168,
+      "sha_list_entry_count": 169,
+      "manifest_excluded": [
+        "13-MANIFEST.json",
+        "14-SHA256SUMS.txt"
+      ],
+      "sha_list_excluded": [
+        "14-SHA256SUMS.txt"
+      ],
+      "count_equation": "170 = 168 + 1(MANIFEST) + 1(SHA256SUMS)",
+      "only_actual_vs_sums": [],
+      "only_sums_vs_actual": [],
+      "unlisted_in_manifest": [],
+      "sums_hash_mismatches": [],
+      "manifest_hash_mismatches": [],
+      "manifest_sha256": "1f642af9bb6c696394bc89dfcf41fcb1cf5fdeae55c0539dbb4925f4320e474d",
+      "sha_list_sha256": "086ec7ae44f722cefe5266ff2f484781d2043db5965375e29e85f5b470d307cc",
+      "all_ok": true
+    }
+  },
+  "public_links": {
+    "network_checked": true,
+    "all_ok": true
+  },
+  "stdout_log": "logs/self-check.stdout.log",
+  "stderr_log": "logs/self-check.stderr.log",
+  "all_ok": true
+}

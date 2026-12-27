@@ -1,0 +1,116 @@
+{
+  "schema": "q12-t6-combined-delivery-review-manifest/v1",
+  "task": "Q12-P2.1-T6-COMBINED-DELIVERY-CONSISTENCY-AND-REVIEW-READINESS-10",
+  "inputs": [
+    "Q12-P2.1-T6-Audit-Findings-Correction-And-Evidence-Closure-08",
+    "Q12-P2.1-T6-Run-Ledger-Semantic-Correction-And-Validation-09"
+  ],
+  "generated_utc": "2026-12-27T04:20:36Z",
+  "file_count": 18,
+  "total_bytes": 328222,
+  "sha_list_entry_count": 18,
+  "count_convention": "actual = body(MANIFEST file_count) + 1(11-MANIFEST.json) + 1(12-SHA256SUMS.txt); SHA256SUMS lists all files except itself; MANIFEST lists all files except itself and SHA256SUMS",
+  "gate_conclusion": {
+    "G-P2F-PROOF": "NOT PASS",
+    "G2_authorized": false,
+    "impact_of_this_task": "NONE: delivery self-audit and review preparation only; no new mathematical proof"
+  },
+  "self_check": {
+    "passed": 24,
+    "total": 24,
+    "failed": [],
+    "all_ok": true
+  },
+  "files": [
+    {
+      "path": "00-READ-FIRST.md",
+      "bytes": 2454,
+      "sha256": "698ea02e901388c6a2b7d2d4200778dbc67d8695b266f732f1034d98282b9488"
+    },
+    {
+      "path": "01-COMBINED-DELIVERY-SELF-AUDIT.md",
+      "bytes": 7116,
+      "sha256": "c3d56ab60c932a8d942db5a5b19a3401327a4cd68dd8c8ce7e3022985f2c1c37"
+    },
+    {
+      "path": "02-18-PART-CROSS-CHECK.csv",
+      "bytes": 10114,
+      "sha256": "5f7306f32893ffa0a3e3c51479b330e7ceec8f9a4c86873aeaa2b5639f137c7c"
+    },
+    {
+      "path": "03-34-RUN-CROSS-MAPPING.csv",
+      "bytes": 59178,
+      "sha256": "674525eeea7c7581de368c630f9d346c66def9b230e297ca4a8d0eec07f05f32"
+    },
+    {
+      "path": "04-RUN05-EVIDENCE-MAP.csv",
+      "bytes": 4750,
+      "sha256": "aa8298e370501ee1b5a19579a5fdf793a5c2cf5636203d8edfe22b24ec146067"
+    },
+    {
+      "path": "05-216-OBLIGATION-CROSS-CHECK.csv",
+      "bytes": 82633,
+      "sha256": "2a5d845f2a4c1a7b0582a7d2498bdd2e812f36bc9ead08a83558d7ea09a3e2e9"
+    },
+    {
+      "path": "06-CROSS-PACK-REFERENCE-MATRIX.csv",
+      "bytes": 4048,
+      "sha256": "7716974a0f27c1ee290e08c1bac57097c612e5de3f6fd35f78523e28954d2d4e"
+    },
+    {
+      "path": "07-FILE-INTEGRITY-RECONCILIATION.csv",
+      "bytes": 1185,
+      "sha256": "663379dec53af3057d6e60e72fef394a4d49d94aabb89946343e1ee4134f7860"
+    },
+    {
+      "path": "08-AUTOMATED-SELF-CHECK-RESULTS.md",
+      "bytes": 10629,
+      "sha256": "afbecb3aaf655a0f14f6078b55de4a58e6bfd62c2459db3115bf1e7b7f015e7b"
+    },
+    {
+      "path": "09-UNRESOLVED-ISSUES.md",
+      "bytes": 4316,
+      "sha256": "675b6cf0d823790a126ea1b1aa10a3061fbf8393e3ee961be9b965e8b3de3df9"
+    },
+    {
+      "path": "10-INDEPENDENT-REVIEW-INPUT-INDEX.md",
+      "bytes": 8991,
+      "sha256": "ca2239a494e6eb0e87fbfd72078d722d7085ac13e68a1495ce381a4f6b6403aa"
+    },
+    {
+      "path": "logs/public-link-check.json",
+      "bytes": 9816,
+      "sha256": "159595f87edf4547874396ec3cbfc93a2f5e29a481526e376e312cfe3923a203"
+    },
+    {
+      "path": "logs/self-check-results.json",
+      "bytes": 55420,
+      "sha256": "73c3da089b90a6f7ab1c920bad4478d2d445d09b75b83d45ed3887c27c070841"
+    },
+    {
+      "path": "logs/self-check.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/self-check.stdout.log",
+      "bytes": 516,
+      "sha256": "61c40be6589e01d644fbd792bd507be989179f3f553d0fd484671ee2010d2fb1"
+    },
+    {
+      "path": "scripts/combined_self_check.py",
+      "bytes": 40736,
+      "sha256": "fef32d4edae8ec2f406d148624b352efcbafd4327b3cf43762d3bb3b0ab8c684"
+    },
+    {
+      "path": "scripts/finalize.py",
+      "bytes": 3049,
+      "sha256": "5d4b31fda8fbb24635beb8a290152ef35c0d50b3035823a20790418609fbeb50"
+    },
+    {
+      "path": "scripts/write_reports.py",
+      "bytes": 23271,
+      "sha256": "0896a814e035f87f236d078f96c48fd52167169923bdc578fd8bf7316fd515ca"
+    }
+  ]
+}
